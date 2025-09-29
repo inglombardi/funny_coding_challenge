@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# Allow only these
+!output/
+!final_solution.c
+!main.c
+!main5.c
+!output.txt
+
+# Keep the .gitignore itself
+!.gitignore

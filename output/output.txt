@@ -1,0 +1,4 @@
+Filter: name=Nicola, age_avg=42, salary_avg=15010.10, sigma=9578.27
+
+Name=Nicola | Age=59 | Salary=31323.00
+Name=Nicola | Age=58 | Salary=25563.00
